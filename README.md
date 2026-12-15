@@ -13,7 +13,6 @@ Development: https://github.com/twardoch/ezgooey/
 
 `Gooey` is a Python package, which lets you turn argparse-based CLI apps into cross-platform GUI apps. `ezgooey.ez` makes this even simpler.
 
-
 Current build status
 ====================
 
