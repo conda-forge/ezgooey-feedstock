@@ -1,5 +1,5 @@
 {% set name = "ezgooey" %}
-{% set version = "2.7.8" %}
+{% set version = "2.7.9" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/twardoch/ezgooey/archive/v{{ version }}.tar.gz
-  sha256: 47803272178baa0599f8edab5b74438b2cec018a12c97d5a5d4271fd159bf756
+  sha256: 0699917dbbf2db603cce8494b29edc013d8cbe39ba70ecaa80c8a9cd8db9b7ad
 
 build:
   noarch: python
